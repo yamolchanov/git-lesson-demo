@@ -1,1 +1,3 @@
-# git-lesson-demo
+# git-lesson-demo 
+
+Учебный проект для знакомства с Git
